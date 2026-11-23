@@ -1,0 +1,6 @@
+system-monitor
+*.o
+*.obj
+*.exe
+*.out
+imgui.ini
